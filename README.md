@@ -1,7 +1,7 @@
 Zero-trust File Transfer Protocol (ZT-FTP)
 1. Group Members
     Ahmad Hassouneh
-    Hala Abu Bajeh 
+    /Hala Abu Bajeh 
 
 2. General Description
 This project implements a multi-threaded client-server file-sharing application using Java TCP sockets. The system follows a Zero-Trust security model, where the server validates every client request, enforces strict access controls, and handles malformed inputs without crashing.
@@ -72,3 +72,4 @@ Testing Commands:
 Create or paste .txt files into your specific user folder within client_storage to test the UPLOAD command.
 
 Note: When a client uploads a file from their local directory, it will be securely stored on the server inside server_storage/[username].
+
